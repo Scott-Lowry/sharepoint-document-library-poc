@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="icm-sp-poc.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
